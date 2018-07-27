@@ -7,3 +7,4 @@ mapping (keep at this for better understanding.)
 
 React Component vs React Element?
 -a component is a function or class that optionally accepts input and returns a react element
+-components cannot be children, you must return an element to render as a child
