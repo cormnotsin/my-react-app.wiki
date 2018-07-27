@@ -4,3 +4,6 @@ VirtualDOM: A small virtual portion of the DOM that can be edited dynamically wi
 PIT mutation testing: Automatically sends mutations to your junits and if the mutation survives, you got bad tests yo.
 
 mapping (keep at this for better understanding.)
+
+React Component vs React Element?
+-a component is a function or class that optionally accepts input and returns a react element
