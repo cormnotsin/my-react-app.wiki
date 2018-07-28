@@ -10,3 +10,7 @@ React Component vs React Element?
 -components cannot be children, you must return an element to render as a child
 
 babel translates your JSX into normal javascript. JSX seems to be a bit more user friendly.
+
+
+A functional component returns the UI of the component
+a class component can specify what the UI will look like using the render() method
