@@ -14,3 +14,28 @@ babel translates your JSX into normal javascript. JSX seems to be a bit more use
 
 A functional component returns the UI of the component
 a class component can specify what the UI will look like using the render() method
+
+
+Lifecycle Events:
+
+1.) Constructor: establishes the initial state of the component
+
+2.) Render: draws the UI
+
+3.) componentDidMount: after the constructor is called and the component is mounted to the DOM, this gets called
+	-used for things like ajax requests to fetch data
+
+4.) componentDidUpdate: invoked whenever the component updates. Not called on the initial render
+
+5.) componentWillUnmount: invoked whenever a component is removed from the dom
+	-such as changing routes
+	-a listener that was created in DidMount would need to be removed here to prevent memory leaks
+
+6.) getDerivedStateFromProps: if you want to get the parent component props and set those props on the local state of the component
+
+7.) shouldComponentUpdate: checks conditions set to see if the component should rerender
+
+
+
+APIs talk to external resources
+
