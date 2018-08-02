@@ -26,6 +26,7 @@ Lifecycle Events:
 	-used for things like ajax requests to fetch data
 
 4.) componentDidUpdate: invoked whenever the component updates. Not called on the initial render
+        -when we know the component isn't going to remount but we want to update that component with new data, we would put the logic here. Comparing the old data to the new data, if it does not match, update with new data.
 
 5.) componentWillUnmount: invoked whenever a component is removed from the dom
 	-such as changing routes
