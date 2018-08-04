@@ -40,3 +40,4 @@ Lifecycle Events:
 
 APIs talk to external resources
 
+When styling within a component, it may be necessary to use className= instead of class=
