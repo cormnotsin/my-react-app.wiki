@@ -53,3 +53,7 @@ If you want to pass props to a component using React router, use render:
     return <Topic props='value' />\
 }} />
 `
+
+
+## next steps ## 
+* Higher Order Components
