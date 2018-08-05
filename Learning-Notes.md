@@ -57,3 +57,7 @@ If you want to pass props to a component using React router, use render:
 
 ## next steps ## 
 * Higher Order Components
+* Render props
+* New context api for react
+* Redux Modex
+*
