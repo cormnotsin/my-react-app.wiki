@@ -43,4 +43,13 @@ APIs talk to external resources
 When styling within a component, it may be necessary to use className= instead of class=
 
 use path when: you're building nested routes you use path because you want to keep the dynamic portion of the route
+
 use url when: you're building nested link components to get the exact url
+
+If you want to pass props to a component using React router, use render:
+
+`
+<Route path={`{match.path}/:topicId`} render ={() => {
+    return <Topic props='value' />\
+}} />
+`
