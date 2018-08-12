@@ -15,6 +15,11 @@
 
 This prompts the user with a window they must interact with.
 
+Three types of pop-up boxes
+`confirm("Hi!");
+prompt("Bye!");
+alert("Hello");`
+
 ### Objects
 `var personObject = {
     firstName : "John",
