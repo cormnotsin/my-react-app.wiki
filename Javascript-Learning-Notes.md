@@ -14,3 +14,13 @@
 }`
 
 This prompts the user with a window they must interact with.
+
+### Objects
+`var personObject = {
+    firstName : "John",
+    lastName : "Smith"
+}
+personObject.age = 23;
+personObject["salary"] = 14000;`
+
+You can keep building onto an object after it's created without declaring the new attribute.
