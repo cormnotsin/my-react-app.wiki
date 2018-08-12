@@ -24,3 +24,13 @@ personObject.age = 23;
 personObject["salary"] = 14000;`
 
 You can keep building onto an object after it's created without declaring the new attribute.
+
+`for (var member in personObject)
+{
+    if (personObject.hasOwnProperty(member))
+    {
+        console.log("the member " + member + " of personObject is " + personObject[member])
+    }
+}`
+
+search for a property within an object using this method.
